@@ -1,0 +1,19 @@
+{
+    "version": "0.1.0",
+    "description": "Database client and SQL editor",
+    "homepage": "https://zqlz.dev",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/samurmaykrr/zqlz/releases/download/v0.1.0/ZQLZ-x86_64.zip",
+            "hash": "7ba52093c82114fb6e05c348ede3b374a567ca2cb99dceeefbac8a95a87181a2"
+        }
+    },
+    "bin": "bin\\zqlz.exe",
+    "shortcuts": [
+        [
+            "ZQLZ.exe",
+            "ZQLZ"
+        ]
+    ]
+}
